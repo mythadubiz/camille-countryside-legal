@@ -90,11 +90,11 @@
     </div>
 
     <div class="container">
-        <p class="meta">Last updated: September 28, 2026</p>
+        <p class="meta">Last updated: December 25, 2026</p>
 
         <div class="highlight">
-            <strong>Summary:</strong> Camille Countryside is a children's bedtime story app that respects your family's privacy. All data stays on your device and your personal iCloud account. We do not collect, store, or transmit any personal information. We have no servers and no analytics.
-         Starting with the latest version, the app can send <strong>anonymous usage statistics</strong> — but only if a parent explicitly agrees when asked. It is <strong>off until you say yes</strong>, it contains nothing personal, it uses <strong>no advertising identifier</strong>, and it can be turned off again at any time in Settings. See <a href="#analytics">section 7</a>.</div>
+            <strong>Summary:</strong> Camille Countryside is a children's bedtime story app that respects your family's privacy. Your recordings and settings stay on your device and in your personal iCloud account. We do not collect, store, or transmit any personal information.
+         Starting with the latest version, the app can send <strong>anonymous usage statistics and crash reports</strong> — but only if a parent explicitly agrees when asked. They are <strong>off until you say yes</strong>, they contain nothing personal, they use <strong>no advertising identifier</strong>, and you can turn them off again at any time in Settings. See <a href="#analytics">section 7</a>.</div>
 
         <h2>1. Introduction</h2>
         <p>Camille Countryside ("the App") is developed by Thadubiz ("we", "us", "our"). This Privacy Policy explains how we handle information when you use our App. We are committed to protecting your privacy and your children's privacy.</p>
@@ -104,15 +104,15 @@
         <ul>
             <li>We do <strong>not</strong> collect any personal information</li>
             <li>We do <strong>not</strong> access your voice recordings</li>
-            <li>We do <strong>not</strong> use analytics or tracking SDKs</li>
+            <li>We do <strong>not</strong> track you across other apps or websites. Anonymous usage statistics and crash reports are sent only if you accept them &mdash; see <a href="#analytics">section 7</a></li>
             <li>We do <strong>not</strong> serve advertisements</li>
-            <li>We do <strong>not</strong> share any data with third parties</li>
-            <li>We have <strong>no servers</strong> &mdash; zero backend infrastructure</li>
+            <li>We do <strong>not</strong> sell or share any personal data</li>
+            <li>We have <strong>no servers</strong> of our own: your recordings are never sent to us</li>
         </ul>
 
         <h2>3. Data Storage</h2>
         <h3>3.1 On-Device Storage</h3>
-        <p>All your data is stored locally on your device:</p>
+        <p>Your recordings and settings are stored locally on your device:</p>
         <ul>
             <li><strong>Voice recordings</strong> (.m4a files) &mdash; when you record your own narration, audio files are saved in the app's private Documents directory</li>
             <li><strong>User preferences</strong> (language, audio settings, onboarding status) are stored in UserDefaults</li>
@@ -131,12 +131,12 @@
         <p>You can revoke microphone permission at any time in iOS Settings.</p>
 
         <h2>5. In-App Purchases</h2>
-        <p>Camille Countryside offers a one-time purchase to unlock all episodes. Purchases are processed entirely by Apple through the App Store. We do not collect any payment information. Purchase status is verified locally on your device via StoreKit.</p>
+        <p>Camille Countryside is free to download and its first 7 episodes can be read at no cost. A one-time purchase unlocks all 20 episodes. Purchases are processed entirely by Apple through the App Store. We do not collect any payment information. Purchase status is verified locally on your device via StoreKit.</p>
 
         <h2>6. Children's Privacy</h2>
         <p>Camille Countryside is designed for children aged 3 and above, to be used with parental supervision. We take children's privacy very seriously:</p>
         <ul>
-            <li>We collect <strong>absolutely no data</strong> from children or adults</li>
+            <li>We collect <strong>no personal data</strong> from children or adults; the optional statistics and crash reports of section 7 are off by default and need an adult's choice</li>
             <li>The App contains <strong>no advertisements</strong></li>
             <li>The App contains <strong>no links to external websites</strong> accessible to children</li>
             <li>The App contains <strong>no social features</strong></li>
@@ -145,22 +145,23 @@
         </ul>
         <p>We comply with the Children's Online Privacy Protection Act (COPPA) and applicable international regulations regarding children's privacy.</p>
 
-        <h2 id="analytics">7. Anonymous Usage Statistics (Optional)</h2>
-        <p>The first time the App opens, it asks whether you agree to share <strong>anonymous usage statistics</strong>. You can decline, and the App works exactly the same. You can change your mind at any time in <strong>Settings &rarr; Anonymous statistics</strong>.</p>
+        <h2 id="analytics">7. Anonymous Usage Statistics and Crash Reports (Optional)</h2>
+        <p>The first time the App opens, it asks whether you agree to share <strong>anonymous usage statistics and crash reports</strong>. You can decline, and the App works exactly the same. If the question itself changes, for example to describe these reports, the App asks it again once. You can change your mind at any time in <strong>Settings &rarr; Anonymous statistics</strong>.</p>
         <p><strong>Nothing is sent unless you say yes.</strong> Until then — and again immediately if you turn it off — the App transmits nothing at all.</p>
-        <p>If you agree, the App records simple, anonymous facts about how the stories are used, so we can make them better. For example: that an episode was opened, whether it was read to the end or left before the last page, that the purchase screen was shown, or that the voice-recording feature was used. These are counts of actions, not content.</p>
-        <p><strong>What is never collected:</strong> your name, your child's name, your email, your address, your contacts, your location, your photos, and <strong>your voice recordings</strong> — the stories you record in your own voice stay on your device and in your private iCloud, and are never sent to us or to anyone else.</p>
-        <p><strong>No advertising identifier.</strong> The App is built with the variant of Google Analytics for Firebase that excludes the advertising identifier (IDFA) entirely. The App displays no advertising and does not track you across other apps or websites.</p>
-        <p>These statistics are processed by <strong>Google Analytics for Firebase</strong> on our behalf, and are retained only for a limited period before being deleted automatically. Google's handling of this data is described in the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a> documentation.</p>
+        <p>If you agree, the App records simple, anonymous facts about how the stories are used, so we can make them better. For example: that an episode was opened, whether it was read to the end or left before the last page, that the purchase screen was shown, that the full story was purchased, or that the voice-recording feature was used. These are counts of actions, not content. The type of device, the system version, the App version, the language and the country are recorded with them. The country is deduced from the internet address (at most down to the region or city); the App never asks for access to your position.</p>
+        <p>If you agree, the App also sends a <strong>crash report</strong> when it closes unexpectedly or runs into an error: the technical cause of the problem, the type of device, the system version and the App version. It is used only to repair the App.</p>
+        <p><strong>What is never collected:</strong> your name, your child's name, your email, your address, your contacts, your exact position, your photos, and <strong>your voice recordings</strong> — the stories you record in your own voice stay on your device and in your private iCloud, and are never sent to us or to anyone else.</p>
+        <p><strong>No advertising identifier.</strong> The App does not use the advertising identifier (IDFA) at all. It displays no advertising and does not track you across other apps or websites.</p>
+        <p>These statistics and crash reports are processed on our behalf by <strong>Google Analytics</strong> and its companion crash-report service, and are kept only for a limited period before being deleted automatically. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How this information is handled</a>.</p>
 
         <h2>8. Data Deletion</h2>
-        <p>Since all data is stored on your device and your personal iCloud account:</p>
+        <p>Your recordings and settings are stored on your device and in your personal iCloud account:</p>
         <ul>
             <li>Delete individual voice recordings within the App</li>
             <li>Delete the App entirely to remove all local data</li>
             <li>Manage iCloud data through iOS Settings &gt; Apple ID &gt; iCloud &gt; Manage Storage</li>
         </ul>
-        <p>There is no data on our servers to delete because we have no servers.</p>
+        <p>We have no servers of our own, so there is nothing for us to delete there. The optional statistics and crash reports of section 7 are deleted automatically after a limited period; you can stop them at any time in the App's Settings.</p>
 
         <h2>9. Changes to This Policy</h2>
         <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes by updating the "Last updated" date at the top of this page.</p>
